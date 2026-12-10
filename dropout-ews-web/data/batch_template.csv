@@ -1,0 +1,41 @@
+student_ref,age,sex,grade_last_year,relation_to_head,mother_alive,father_alive,lives_with_mother,lives_with_father,mother_edu,father_edu,head_edu,wealth_quintile,area,division,ethnicity,household_size,children_5_17,has_electricity,has_mobile,has_internet,owns_land,has_bank_account,owns_house
+S001,7,Male,0,Child of head,1,1,1,1,2,0,1,1,Rural,Chattogram,Bengali,8,2,1,1,0,0,1,1
+S002,15,Female,9,Grandchild,1,1,1,0,1,0,0,4,Rural,Rajshahi,Bengali,5,2,1,1,0,0,0,1
+S003,12,Male,5,Child of head,1,1,1,1,1,0,2,2,Rural,Rangpur,Bengali,4,4,1,1,1,0,0,0
+S004,16,Male,10,Child of head,1,1,1,1,0,1,1,1,Rural,Mymenshing,Bengali,6,3,1,1,0,0,0,1
+S005,7,Male,0,Child of head,1,1,1,0,0,2,1,5,Rural,Sylhet,Bengali,6,2,1,1,0,1,0,0
+S006,14,Male,8,Child of head,1,1,1,1,2,2,1,4,Rural,Dhaka,Bengali,3,2,1,1,0,0,1,1
+S007,11,Male,3,Child of head,1,1,1,1,0,1,1,4,Rural,Rajshahi,Bengali,3,4,1,1,0,1,0,1
+S008,8,Male,2,Child of head,1,1,1,1,1,1,0,5,Rural,Dhaka,Bengali,4,1,1,1,0,1,0,1
+S009,7,Male,1,Child of head,1,1,1,1,0,1,1,1,Urban,Khulna,Bengali,7,1,1,1,0,1,0,0
+S010,17,Male,11,Child of head,1,1,1,1,1,1,2,2,Rural,Rajshahi,Bengali,7,3,1,1,0,0,1,1
+S011,16,Female,10,Child of head,1,1,1,1,1,0,0,2,Rural,Sylhet,Bengali,6,3,1,1,0,0,1,1
+S012,7,Female,1,Other relative,1,1,0,0,1,1,1,3,Urban,Rajshahi,Bengali,8,4,0,1,1,0,0,1
+S013,6,Male,0,Grandchild,1,1,1,0,0,2,2,3,Rural,Dhaka,Bengali,6,4,1,1,0,0,1,1
+S014,16,Male,10,Child of head,1,1,1,0,0,1,0,1,Rural,Rangpur,Bengali,8,4,1,1,0,0,0,0
+S015,8,Female,2,Child of head,1,1,1,1,2,2,0,2,Rural,Sylhet,Bengali,4,3,1,1,0,0,0,1
+S016,12,Male,6,Grandchild,1,1,1,1,2,2,2,4,Rural,Rangpur,Bengali,4,3,1,1,0,1,0,0
+S017,11,Female,4,Child of head,1,1,1,1,2,0,3,2,Urban,Rangpur,Bengali,5,2,1,1,1,0,1,1
+S018,15,Male,8,Child of head,1,1,1,1,0,2,0,1,Rural,Khulna,Bengali,6,3,1,1,1,1,0,1
+S019,6,Male,0,Child of head,1,1,1,1,2,2,1,3,Rural,Chattogram,Bengali,8,4,0,1,0,1,1,1
+S020,7,Female,0,Child of head,1,1,1,0,0,3,1,4,Rural,Khulna,Bengali,8,4,1,1,0,1,1,1
+S021,11,Male,5,Child of head,1,1,1,0,1,2,0,3,Rural,Dhaka,Bengali,5,3,1,1,1,1,0,1
+S022,17,Male,11,Child of head,1,1,1,1,0,0,0,5,Rural,Rangpur,Bengali,4,3,0,0,0,1,1,1
+S023,9,Male,1,Other relative,1,1,0,0,2,2,0,4,Rural,Barishal,Bengali,3,3,1,1,0,1,0,1
+S024,14,Female,8,Child of head,1,1,1,0,2,2,0,2,Rural,Barishal,Other,6,2,1,1,0,0,1,1
+S025,14,Male,5,Child of head,1,1,1,0,1,1,1,2,Rural,Rangpur,Bengali,6,3,1,1,1,0,0,1
+S026,9,Female,0,Child of head,1,0,1,0,0,1,1,3,Rural,Rajshahi,Bengali,6,2,1,1,0,1,0,1
+S027,15,Female,7,Child of head,1,1,1,1,2,1,0,3,Rural,Rangpur,Bengali,8,1,1,1,0,1,0,1
+S028,9,Female,2,Child of head,1,1,1,1,3,3,2,3,Rural,Dhaka,Bengali,7,2,1,0,0,0,0,1
+S029,11,Female,3,Grandchild,1,1,1,1,1,0,2,5,Rural,Khulna,Bengali,5,2,1,1,0,0,0,1
+S030,8,Male,0,Grandchild,1,1,1,1,2,2,0,4,Rural,Dhaka,Bengali,8,4,1,1,1,0,1,1
+S031,7,Female,0,Child of head,1,1,1,1,2,0,1,1,Rural,Dhaka,Bengali,3,3,1,1,0,0,1,1
+S032,17,Male,10,Child of head,1,1,1,1,0,2,2,1,Rural,Dhaka,Bengali,6,3,1,1,1,0,1,1
+S033,13,Female,7,Child of head,1,0,1,0,1,3,1,3,Urban,Rajshahi,Bengali,3,3,1,1,0,0,0,0
+S034,15,Female,6,Grandchild,1,1,1,1,0,0,2,2,Rural,Rangpur,Bengali,4,3,0,1,1,1,0,1
+S035,12,Male,6,Child of head,1,1,1,1,0,0,1,2,Rural,Khulna,Other,7,3,1,1,0,1,1,1
+S036,9,Male,3,Child of head,1,1,1,0,0,0,1,5,Rural,Rajshahi,Bengali,8,4,1,1,0,1,0,1
+S037,16,Female,7,Child of head,1,1,1,1,1,0,2,4,Rural,Barishal,Bengali,6,3,1,1,1,1,1,1
+S038,15,Female,9,Child of head,1,1,1,1,1,1,0,5,Rural,Sylhet,Bengali,3,1,0,1,0,0,0,0
+S039,13,Female,7,Child of head,1,1,1,1,0,0,2,2,Rural,Barishal,Bengali,6,1,1,1,1,0,0,1
+S040,9,Male,0,Child of head,1,1,1,0,1,2,0,4,Rural,Barishal,Bengali,3,1,1,0,0,1,0,1

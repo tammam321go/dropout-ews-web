@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>School Dropout Early-Warning System | Bangladesh</title>
+  <meta name="description" content="Machine learning early-warning system for school dropout in Bangladesh, built on MICS 2019. CSE431 project, Daffodil International University.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2312355b'/%3E%3Cpath d='M8 22l6-8 4 5 6-9' stroke='white' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="#overview">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M8 22l6-8 4 5 6-9" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>Dropout Early-Warning System</strong>
+        <small>Bangladesh | MICS 2019</small>
+      </span>
+    </a>
+    <span class="topbar-meta">CSE431 Machine Learning | Daffodil International University</span>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <nav>
+      <div class="nav-group">Project</div>
+      <a href="#overview" data-page="overview">Overview</a>
+      <div class="nav-group">Application</div>
+      <a href="#risk" data-page="risk">Risk Assessment</a>
+      <a href="#batch" data-page="batch">Batch Screening</a>
+      <div class="nav-group">Evidence</div>
+      <a href="#data" data-page="data">Data and EDA</a>
+      <a href="#models" data-page="models">Models and Tuning</a>
+      <a href="#evaluation" data-page="evaluation">Evaluation and Explainability</a>
+      <a href="#impact" data-page="impact">Impact and Limitations</a>
+      <div class="nav-group">About</div>
+      <a href="#team" data-page="team">Team and AI Usage</a>
+    </nav>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <main class="main">
+    <div class="content" id="view" aria-live="polite"></div>
+    <footer class="footer" id="footer"></footer>
+  </main>
+
+  <div class="tooltip" id="tooltip" role="tooltip"></div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" aria-label="Close">Close</button>
+    <img alt="">
+    <p></p>
+  </div>
+
+  <script src="data/team.js"></script>
+  <script src="data/site.js"></script>
+  <script src="data/model.js"></script>
+  <script src="assets/js/engine.js"></script>
+  <script src="assets/js/charts.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Private MICS-derived data: never commit (UNICEF terms of use)
+*.sav
+mics_population.csv
+train.csv
+test.csv
+demo_examples.csv
+data/private/
+
+__pycache__/
+.venv/
+node_modules/
+.vercel/
+.DS_Store

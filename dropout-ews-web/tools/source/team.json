@@ -1,0 +1,14 @@
+{
+  "course": "CSE431 Machine Learning, Fall 2026, Daffodil International University",
+  "group": "FILL IN",
+  "members": [
+    {"name": "Tammam Ibn Aman", "id": "232-15-755", "role": "Industry problem and dataset", "contribution": "FILL IN %"},
+    {"name": "Nushrat Zahan Jui", "id": "FILL IN", "role": "EDA and preprocessing", "contribution": "FILL IN %"},
+    {"name": "Member 3 name", "id": "FILL IN", "role": "Model development", "contribution": "FILL IN %"},
+    {"name": "Member 4 name", "id": "FILL IN", "role": "Tuning and evaluation", "contribution": "FILL IN %"},
+    {"name": "Member 5 name", "id": "FILL IN", "role": "Application and integration", "contribution": "FILL IN %"}
+  ],
+  "ai_usage": [
+    {"tool": "FILL IN (e.g. Claude)", "purpose": "FILL IN (e.g. scaffolding the Streamlit app code)", "sections": "FILL IN (e.g. Working application)", "estimated_percent": "FILL IN"}
+  ]
+}

@@ -1,0 +1,45 @@
+Train: 42051 | Test: 10563 | Dropout rate (test): 3.10%
+
+Baseline models (notebook 03, test set):
+                                   family  accuracy  precision  recall     f1  roc_auc  train_f1
+model                                                                                           
+AdaBoost              Ensemble (boosting)     0.951      0.190   0.180  0.185    0.738     0.194
+Gradient Boosting     Ensemble (boosting)     0.970      0.558   0.089  0.153    0.755     0.208
+Random Forest          Ensemble (bagging)     0.969      0.463   0.076  0.131    0.721     0.995
+Logistic Regression                Linear     0.687      0.064   0.667  0.116    0.734     0.116
+SVM (RBF kernel)          Kernel / margin     0.856      0.064   0.266  0.103    0.623     0.179
+Decision Tree                        Tree     0.933      0.082   0.116  0.096    0.537     0.997
+KNN                        Instance-based     0.721      0.052   0.462  0.093    0.651     0.210
+Neural Network (MLP)       Neural network     0.916      0.061   0.119  0.081    0.585     0.584
+
+Tuning before/after:
+            model  cv_f1_tuned  f1_before  f1_after  recall_before  recall_after  auc_before  auc_after
+    Decision Tree        0.155      0.096     0.175          0.116         0.220       0.537      0.699
+    Random Forest        0.207      0.131     0.193          0.076         0.131       0.721      0.748
+Gradient Boosting        0.213      0.153     0.197          0.089         0.214       0.755      0.756
+
+Best params:
+  Decision Tree: {'min_samples_leaf': 100, 'max_depth': 15, 'criterion': 'entropy'}
+  Random Forest: {'n_estimators': 100, 'min_samples_leaf': 20, 'max_features': 0.5, 'max_depth': 16}
+  Gradient Boosting: {'min_samples_leaf': 20, 'max_iter': 100, 'max_depth': 5, 'learning_rate': 0.03, 'l2_regularization': 0}
+
+Final model: Gradient Boosting
+Threshold comparison (test set):
+                accuracy  precision  recall     f1  roc_auc
+Default (0.50)     0.946      0.182   0.214  0.197    0.756
+Chosen (0.51)      0.949      0.196   0.205  0.200    0.756
+Chosen threshold: 0.51
+
+Top 10 permutation importances:
+age                  0.0699
+grade_last_year      0.0618
+mother_edu           0.0228
+over_age             0.0188
+sex                  0.0173
+relation_to_head     0.0166
+division             0.0126
+lives_with_mother    0.0067
+wealth_quintile      0.0056
+father_edu           0.0019
+
+Versions: sklearn 1.6.1, shap 0.54.1, pandas 2.3.3

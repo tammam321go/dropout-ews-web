@@ -1,0 +1,170 @@
+{
+  "final_model": "Gradient Boosting",
+  "threshold": 0.51,
+  "numeric_features": [
+    "age",
+    "grade_last_year",
+    "over_age",
+    "mother_alive",
+    "father_alive",
+    "lives_with_mother",
+    "lives_with_father",
+    "mother_edu",
+    "father_edu",
+    "head_edu",
+    "wealth_quintile",
+    "household_size",
+    "children_5_17",
+    "has_electricity",
+    "has_mobile",
+    "has_internet",
+    "owns_land",
+    "has_bank_account",
+    "owns_house"
+  ],
+  "categorical_features": [
+    "sex",
+    "relation_to_head",
+    "area",
+    "division",
+    "ethnicity"
+  ],
+  "categories": {
+    "sex": [
+      "Female",
+      "Male"
+    ],
+    "relation_to_head": [
+      "Child of head",
+      "Domestic worker",
+      "Grandchild",
+      "Other relative"
+    ],
+    "area": [
+      "Rural",
+      "Urban"
+    ],
+    "division": [
+      "Barishal",
+      "Chattogram",
+      "Dhaka",
+      "Khulna",
+      "Mymenshing",
+      "Rajshahi",
+      "Rangpur",
+      "Sylhet"
+    ],
+    "ethnicity": [
+      "Bengali",
+      "Other"
+    ]
+  },
+  "numeric_ranges": {
+    "age": {
+      "min": 6.0,
+      "max": 17.0,
+      "median": 11.0
+    },
+    "grade_last_year": {
+      "min": 0.0,
+      "max": 14.0,
+      "median": 4.0
+    },
+    "over_age": {
+      "min": -8.0,
+      "max": 10.0,
+      "median": 0.0
+    },
+    "mother_alive": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "father_alive": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "lives_with_mother": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "lives_with_father": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "mother_edu": {
+      "min": 0.0,
+      "max": 3.0,
+      "median": 1.0
+    },
+    "father_edu": {
+      "min": 0.0,
+      "max": 3.0,
+      "median": 1.0
+    },
+    "head_edu": {
+      "min": 0.0,
+      "max": 3.0,
+      "median": 1.0
+    },
+    "wealth_quintile": {
+      "min": 1.0,
+      "max": 5.0,
+      "median": 3.0
+    },
+    "household_size": {
+      "min": 1.0,
+      "max": 9.0,
+      "median": 5.0
+    },
+    "children_5_17": {
+      "min": 1.0,
+      "max": 6.0,
+      "median": 2.0
+    },
+    "has_electricity": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "has_mobile": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "has_internet": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "owns_land": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "has_bank_account": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "owns_house": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    }
+  },
+  "test_scores": {
+    "accuracy": 0.9494,
+    "precision": 0.1959,
+    "recall": 0.2049,
+    "f1": 0.2003,
+    "roc_auc": 0.7556
+  },
+  "versions": {
+    "sklearn": "1.6.1",
+    "shap": "0.54.1"
+  }
+}
