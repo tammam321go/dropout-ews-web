@@ -7,7 +7,7 @@ window.TEAM = {
     { name: "Nushrat Zahan Jui", id: "232-15-910", role: "EDA and preprocessing,Application and integration", contribution: "40%" },
   ],
   aiUsage: [
-    { tool: "FILL IN (e.g. Claude)", purpose: "FILL IN (e.g. building the web application code)",
-      sections: "FILL IN (e.g. Working application)", percent: "FILL IN" },
+    { tool: "Claude", purpose: "Helping Write the Codes, Building the web application code)",
+      sections: "Notebooks, Working application", percent: "60" },
   ],
 };
